@@ -44,6 +44,7 @@ export function OgImage({ title, description, config }: OgProps) {
 				flexDirection: 'column',
 				width: '100%',
 				height: '100%',
+				boxSizing: 'border-box',
 				background: bg,
 				padding: '64px 80px',
 				fontFamily: 'Inter',

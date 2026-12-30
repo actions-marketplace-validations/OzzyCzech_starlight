@@ -12,7 +12,7 @@ inputs:
   node-version:
     description: Node.js version to use for the build
     required: false
-    default: '25'
+    default: '26'
   starlight-version:
     description: Override @astrojs/starlight version (e.g. '0.40.1' or '^0.40.0'). Leave empty to use the version pinned in template/package.json.
     required: false
@@ -28,7 +28,7 @@ runs:
   using: composite
   steps:
     - name: Setup Node
-      uses: actions/setup-node@v6
+      uses: actions/setup-node@v7
       with:
         node-version: ${{ inputs.node-version }}
 
